@@ -1,0 +1,31 @@
+feature,importance
+monthly_income,0.2767236440147531
+job_satisfaction,0.09265531833817701
+work_life_balance,0.07489511996295467
+years_at_company,0.06879531927713839
+distance_from_home_km,0.06673392221706786
+overtime_No,0.05730704103830163
+age,0.056251357894253194
+environment_satisfaction,0.04748799384899942
+overtime_Yes,0.04742680172004647
+business_travel_Travel_Frequently,0.03610302260108708
+num_companies_worked,0.03583314337327092
+total_working_years,0.032403368710232416
+years_since_last_promotion,0.029142646352448245
+percent_salary_hike,0.01555727065468465
+marital_status_Single,0.009172404908078477
+job_role_Sales Representative,0.007102057732290237
+education_level,0.0068851781741364766
+business_travel_Non-Travel,0.005806129237097682
+marital_status_Married,0.004890437505494896
+business_travel_Travel_Rarely,0.004841439451631262
+job_role_Human Resources Specialist,0.0044449529997723026
+department_Human Resources,0.004357991473790623
+department_Sales,0.003748009079421212
+marital_status_Divorced,0.0033950299612707947
+job_role_Research Scientist,0.003254438047774695
+department_Research & Development,0.0023171411806079964
+job_role_Laboratory Technician,0.002102661309665227
+job_role_Sales Executive,0.00028514610282948186
+job_role_Software Engineer,8.101283272338511e-05
+job_role_Manufacturing Director,0.0
